@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finite element studies, Umut Aslan</title>
+<meta name="description" content="Static stress analysis of a sword and a generatively designed door handle in Fusion 360.">
+<link rel="canonical" href="https://umutaslan1.github.io/projects/simulation-studies.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Finite element studies, Umut Aslan">
+<meta property="og:description" content="Static stress analysis of a sword and a generatively designed door handle in Fusion 360.">
+<meta property="og:url" content="https://umutaslan1.github.io/projects/simulation-studies.html">
+<meta property="og:image" content="https://umutaslan1.github.io/img/insoles.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="eng">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="wrap bar" aria-label="Main">
+<a class="name" href="../index.html">Umut Aslan</a>
+<a href="../engineering.html" aria-current="true">Engineering</a>
+<a href="../art.html">Art</a>
+<a href="../Umut_Aslan_CV.pdf">CV</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="wrap page"><h1>Finite element studies</h1><p>Two coursework studies in Fusion 360. Both ask the same thing: will this shape survive the load, and what did the design cost in weight?</p></div>
+</header>
+<main id="main">
+<section><div class="wrap"><article><h2>A sword under load</h2><p>Many sword models exist online, but few come with a mechanical analysis. I designed one with a carbon steel blade and grip and ABS fittings, then loaded it in three cases of 1,000 N: along each edge, and at the tip. The figure is based on a published estimate of about 800 N for a sword blow.</p><figure><img src="../img/sword-loads.jpg" alt="Sword model with load arrows along one edge" loading="lazy"><figcaption>Load applied along the full cutting edge.</figcaption></figure><div class="tbl"><table><tbody><tr><th scope="row">Load per case</th><td>1,000 N</td></tr><tr><th scope="row">Minimum safety factor</th><td>2.54 (target 2)</td></tr><tr><th scope="row">Peak stress</th><td>138 MPa, near the fixed end</td></tr><tr><th scope="row">Total mass</th><td>12.1 kg</td></tr></tbody></table></div><figure><img src="../img/sword-stress.jpg" alt="Stress map of the sword, mostly blue" loading="lazy"><figcaption>Stress distribution from the static analysis.</figcaption></figure><p>The sword passes the static test, but it is far too heavy. Early versions of the blade were around 90 kg and I brought it down to 9.7 kg, while a real sword weighs about 1 kg in total. A static test also says little about impact, so dynamic simulation and lighter geometry are the next steps.</p><p><a href="sword-design-report-tr.pdf">Read the full report (PDF, in Turkish)</a></p><h2>A door handle from generative design</h2><p>I drew a deliberately rough handle, marked the regions to keep, and let Fusion 360 find the material between them for a 1,000 N load. I compared three of the results and chose one on cost and function.</p><figure><img src="../img/handle-setup.jpg" alt="Handle with green preserved regions and a red region to redesign" loading="lazy"><figcaption>Green regions are kept. The red block is the part to redesign.</figcaption></figure><p>I then loaded the chosen shape with 8,000 N, eight times the design load. The minimum safety factor was 2.11 and peak stress was 113.6 MPa.</p><figure><img src="../img/handle-stress.jpg" alt="Stress map of the generated handle" loading="lazy"><figcaption>Stress in the generated handle at 8,000 N.</figcaption></figure></article></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<p>For roles, PhD positions or research collaboration, email is the quickest way to reach me.</p>
+<div class="links">
+<a href="mailto:umutalan02@hotmail.com">umutalan02@hotmail.com</a>
+<a href="https://www.linkedin.com/in/umuutasln">LinkedIn</a>
+<a href="https://github.com/umutaslan1">GitHub</a>
+<a href="../Umut_Aslan_CV.pdf">CV (PDF)</a>
+</div>
+<p class="small">© 2026 Umut Aslan, Istanbul</p>
+</div></footer>
+</body>
+</html>
