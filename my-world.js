@@ -5,7 +5,7 @@ const world=document.getElementById('hub').closest('.world');
 const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 const link=(text,url)=>{const a=make('a',text);if(/^https?:/.test(url))a.href=url;return a};
 
-// Rooms: one open at a time, the address says which (#chess, #travel, #tastes)
+// Rooms: one open at a time, the address says which (#cinema, #chess, #travel, #tastes)
 const rooms=[...world.querySelectorAll('.room')];
 const open=()=>{
   const id=location.hash.slice(1),room=rooms.find(r=>r.id===id);
@@ -42,7 +42,7 @@ if((data.cities||[]).length){
   }
 }
 
-// Chess and tastes
+// Cinema, chess and tastes
 for(const list of world.querySelectorAll('[data-list]')){
   const items=data[list.dataset.list]||[];
   if(!items.length)continue;

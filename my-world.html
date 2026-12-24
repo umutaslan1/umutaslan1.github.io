@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My World, Umut Aslan</title>
-<meta name="description" content="Six rooms: Parlak Gezegen, short stories, cinema, a chess coach, travel notes and selected tastes.">
+<meta name="description" content="Six rooms: Parlak Gezegen, short stories, films and series, a chess coach, travel notes and selected tastes.">
 <link rel="canonical" href="https://umutaslan.dev/my-world.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="My World, Umut Aslan">
-<meta property="og:description" content="Six rooms: Parlak Gezegen, short stories, cinema, a chess coach, travel notes and selected tastes.">
+<meta property="og:description" content="Six rooms: Parlak Gezegen, short stories, films and series, a chess coach, travel notes and selected tastes.">
 <meta property="og:url" content="https://umutaslan.dev/my-world.html">
 <meta property="og:image" content="https://umutaslan.dev/img/insoles.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body class="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,11 +32,15 @@
 <section id="hub"><div class="wrap doors">
 <a href="art.html#novel"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 14C18 10 26 12 32 18C38 12 46 10 56 14V50C46 46 38 48 32 54C26 48 18 46 8 50ZM32 18V54"/></svg><h2><span lang="tr">Parlak Gezegen</span></h2><p>My science fiction trilogy</p></a>
 <a href="art.html#stories"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 57L19 34L27 9H37L45 34ZM32 57V37"/><circle cx="32" cy="33" r="4"/></svg><h2>Short Stories</h2><p>Time, isolation and other experiments</p></a>
-<a href="art.html#films"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 15H56V49H8ZM18 15V49M46 15V49M8 26H18M8 38H18M46 26H56M46 38H56"/></svg><h2>Cinema</h2><p>Two short films</p></a>
+<a href="#cinema"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 15H56V49H8ZM18 15V49M46 15V49M8 26H18M8 38H18M46 26H56M46 38H56"/></svg><h2>Cinema</h2><p>Films and series I have watched</p></a>
 <a href="#chess"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M17 55H49M23 55C23 43 35 40 33 30L22 35L15 29L26 15L28 8L34 13C47 16 49 32 44 55"/><circle cx="29" cy="21" r="1.5"/></svg><h2>Chess Coach</h2><p>The tool I built to catch my blunders</p></a>
 <a href="#travel"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 57C20 41 15 34 15 25A17 17 0 0 1 49 25C49 34 44 41 32 57Z"/><circle cx="32" cy="25" r="6"/></svg><h2>Travel Notes</h2><p>My map, city by city</p></a>
-<a href="#tastes"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 48V15L50 9V42"/><circle cx="18" cy="48" r="6"/><circle cx="44" cy="42" r="6"/></svg><h2>Selected Tastes</h2><p>Music and films that keep me focused</p></a>
+<a href="#tastes"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M24 48V15L50 9V42"/><circle cx="18" cy="48" r="6"/><circle cx="44" cy="42" r="6"/></svg><h2>Selected Tastes</h2><p>Music that keeps me focused</p></a>
 </div></section>
+<section class="room" id="cinema"><div class="wrap"><a class="btn close" href="#hub">Close</a><h2>Cinema</h2>
+<p class="lead">Films and series I have watched, with a line on why they stayed with me.</p>
+<div data-list="cinema"><p class="soon">I am putting the first list together.</p></div>
+<p class="aside">Looking for the films I made? <a href="art.html#films">They are on the Art page</a>.</p></div></section>
 <section class="room" id="chess"><div class="wrap"><a class="btn close" href="#hub">Close</a><div class="duo"><div><h2>Chess Coach</h2>
 <p class="lead">I play licensed chess with the Türkiye Chess Federation, so I built myself a coach.</p>
 <p>It is a Python tool that runs my games through the Stockfish engine, points out the blunders and estimates my playing strength.</p>
@@ -48,10 +52,10 @@
 <div class="map" id="map" hidden></div>
 <div class="cities" id="cities"><p class="soon">The first cities are on their way.</p></div></div></section>
 <section class="room" id="tastes"><div class="wrap"><a class="btn close" href="#hub">Close</a><h2>Selected Tastes</h2>
-<p class="lead">Music and films that keep me focused when I work for hours.</p>
+<p class="lead">Music that keeps me focused when I work for hours.</p>
 <div data-list="tastes"><p class="soon">I am putting the first list together.</p></div></div></section>
-<script src="my-world-data.js"></script>
-<script src="my-world.js"></script>
+<script src="my-world-data.js?v=8"></script>
+<script src="my-world.js?v=8"></script>
 </main>
 <footer id="contact"><div class="wrap">
 <h2>Get in touch</h2>

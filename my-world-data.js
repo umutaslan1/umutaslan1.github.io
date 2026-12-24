@@ -18,7 +18,13 @@ window.MY_WORLD = {
   cities: [
   ],
 
-  // SELECTED TASTES: müzik, film, kitap. Spotify bağlantısı çalar olarak görünür. Örnek:
+  // CINEMA: izlediğiniz film ve diziler. Örnek:
+  //   { title: "Film adı", kind: "Film, 2014", note: "Neden aklımda kaldı." },
+  //   { title: "Dizi adı", kind: "Series, 2 seasons", link: "https://www.imdb.com/title/...", note: "Kısa not." },
+  cinema: [
+  ],
+
+  // SELECTED TASTES: müzik. Spotify bağlantısı çalar olarak görünür. Örnek:
   //   { title: "Night writing", kind: "Playlist", link: "https://open.spotify.com/playlist/...", note: "Kısa not." },
   tastes: [
   ],
