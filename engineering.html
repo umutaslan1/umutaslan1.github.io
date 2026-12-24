@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://umutaslan.dev/img/insoles.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body class="eng">
 <a class="skip" href="#main">Skip to content</a>
@@ -57,10 +57,18 @@
 <a href="projects/pressure-sensing-insole.html"><img src="img/insole-right.jpg" alt="Right insole with sensors wired along the foot" loading="lazy"><h3>Pressure-sensing insole</h3><p>Soft sensors made from carbon nanotubes, graphene and silicone, placed under the foot to record gait.</p></a>
 <a href="projects/simulation-studies.html"><img src="img/sword.jpg" alt="CAD model of a sword" loading="lazy"><h3>Finite element studies</h3><p>A sword under 1,000 N loads, and a door handle shaped by generative design.</p></a>
 </div>
+<div class="slam"><a href="https://www.youtube.com/watch?v=LjdCc1s9TY0" aria-label="Watch the SLAM video on YouTube"><svg viewBox="110 40 400 300" role="img" aria-label="Partly explored map of a maze: outer walls, an inner corner and an open edge that the robot has not seen yet">
+<defs><pattern id="unseen" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#dde3e9"/><path d="M0 0V10" stroke="#c6ced6" stroke-width="3"/></pattern></defs>
+<rect x="110" y="40" width="400" height="300" fill="url(#unseen)"/>
+<path class="free" d="M186 137L348 75L324 116L358 76L390 128L409 165L417 230L403 212L388 215L378 252L428 250L257 315Z"/>
+<path class="wall" d="M348 75L186 137L257 315L428 250M358 76L388 152M249 153L280 233L388 193M393 192L399 212L408 208M404 188L417 230"/>
+<g class="dots"><circle cx="297" cy="176" r="3"/><circle cx="333" cy="162" r="3"/><circle cx="339" cy="182" r="3"/><circle cx="305" cy="195" r="3"/></g></svg><span>Watch the video</span></a>
+<div><h3>A robot that maps a maze</h3>
+<p>We connected Gazebo to MATLAB and Simulink, built a maze in simulation and sent a TurtleBot3 Burger through it. As it drives, SLAM works out two things at once: what the maze looks like and where the robot is in it.</p>
+<p class="when">The picture is the robot’s own map, redrawn from a frame of the video. White is explored, striped is not seen yet. Student project, 2023, built on an open MathWorks example.</p></div></div>
 <div class="rows">
 <div><h3>Drone detection with YOLOv11</h3><p>Detecting unmanned aerial vehicles in images.</p></div>
 <div><h3>Optimizer effects on ResNet-101</h3><p>Comparing how the choice of optimizer affects tumour detection on the BraTS dataset.</p></div>
-<div><h3>SLAM in Gazebo</h3><p>An autonomous robot maps a simulated space while locating itself in it. <a href="https://www.youtube.com/watch?v=LjdCc1s9TY0">Watch the video</a></p></div>
 <div><h3>Personal chess coach</h3><p>A Python tool that uses Stockfish to find blunders in my games and estimate playing strength. <a href="my-world.html#chess">See how it works</a></p></div>
 </div>
 </div></section>

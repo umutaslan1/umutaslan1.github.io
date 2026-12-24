@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which picture did you see? EEG decoding, Umut Aslan</title>
+<meta name="description" content="M.Sc. thesis research by Umut Aslan on retrieving the image a person viewed from raw EEG, with a small model trained by contrastive learning.">
+<link rel="canonical" href="https://umutaslan.dev/projects/eeg-decoding.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Which picture did you see? EEG decoding, Umut Aslan">
+<meta property="og:description" content="M.Sc. thesis research by Umut Aslan on retrieving the image a person viewed from raw EEG, with a small model trained by contrastive learning.">
+<meta property="og:url" content="https://umutaslan.dev/projects/eeg-decoding.html">
+<meta property="og:image" content="https://umutaslan.dev/img/insoles.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="stylesheet" href="../style.css?v=12">
+</head>
+<body class="eng">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="wrap bar" aria-label="Main">
+<a class="name" href="../index.html">Umut Aslan</a>
+<a href="../engineering.html" aria-current="true">Engineering</a>
+<a href="../art.html">Art</a>
+<a href="../my-world.html">My World</a>
+<a href="../Umut_Aslan_CV.pdf">CV</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="wrap page"><h1>Which picture did you see?</h1><p>My M.Sc. research at the Turkish-German University: finding the image a person was looking at from their EEG.</p></div>
+<div class="strip"><svg class="line " viewBox="0 95 600 150" aria-hidden="true"><path pathLength="1" d="M600 170.7L595 163.2L590 162.0L585 162.3L580 166.1L575 170.5L570 172.2L565 168.4L560 168.5L555 169.4L550 177.3L545 177.0L540 172.3L535 165.8L530 163.4L525 170.0L520 172.5L515 173.0L510 169.7L505 161.5L500 162.5L495 170.0L490 177.1L485 180.6L480 178.0L475 167.4L470 168.8L465 171.0L460 172.6L455 169.8L450 167.4L445 159.6L440 165.0L435 169.2L430 173.2L425 174.4L420 176.9L415 170.9L410 172.3L405 175.6L400 176.9L395 175.5L390 170.1L385 159.0L380 152.1L375 159.0L370 175.2L365 169.5L360 165.8L355 168.6L350 163.6L345 178.1L340 188.5L335 186.5L330 185.8L325 150.3L320 146.4L315 148.6L310 172.2L305 167.7L300 160.5L295 160.2L290 151.8L285 180.1L280 214.6L275 194.7L270 174.0L265 152.2L260 158.4L255 162.5L250 163.7L245 166.4L240 139.2L235 129.2L230 115.5L225 176.5L220 224.1L215 240.5L210 210.8L205 191.6L200 134.5L195 163.5L190 217.3L185 198.0L180 144.2L175 138.3L170 123.7L165 166.6L160 180.9L155 189.8L150 186.2L145 154.0L140 163.3L135 203.9L130 194.8L125 175.1L120 147.8L115 125.3L110 141.8L105 147.1L100 167.6L95 169.1L90 185.6L85 160.0L80 158.8L75 172.1L70 185.7L65 185.0L60 178.1L55 148.3L50 141.8L45 159.8L40 165.6L35 180.3L30 158.2L25 159.7L20 167.7L15 174.0L10 191.2L5 184.0L0 172.5"/></svg></div>
+</header>
+<main id="main">
+<section><div class="wrap"><article>
+<h2>The problem</h2>
+<p>When you look at a photo of a dog, your brain responds within a fraction of a second. Electrodes on the scalp pick up a faint trace of that response. The question is whether the trace holds enough to tell the dog from a chair, a boat or a slice of bread.</p>
+<p>A good answer helps us understand how the brain handles what we see. It is also a step towards interfaces that work with a cap on the head and no surgery.</p>
+<h2>Why it is hard</h2>
+<ul><li><strong>The signal is faint.</strong> By the time it reaches the scalp it is blurred by the skull and mixed with blinks, muscle movement and everything else the brain is doing.</li>
+<li><strong>The same picture never looks the same twice.</strong> Two recordings of one person seeing one image can differ more than you would expect.</li>
+<li><strong>Every brain is different.</strong> What a model learns from one person does not simply carry over to the next.</li>
+<li><strong>The world has more things than any training set.</strong> A useful model has to cope with objects that it has never been shown.</li></ul>
+<h2>My approach</h2>
+<p>I treat it as a matching problem. One model turns the EEG recording into a point in space, and another does the same for the picture. Contrastive learning pulls a recording and its own picture together and pushes the others away. To identify a picture, look for the nearest point.</p>
+<div class="flow" role="img" aria-label="An EEG recording goes through a small EEG encoder and a picture goes through an image model. Both arrive in a shared space where matching pairs sit close together.">
+<div class="in1"><svg class="line" viewBox="120 95 260 150"><path pathLength="1" d="M600 170.7L595 163.2L590 162.0L585 162.3L580 166.1L575 170.5L570 172.2L565 168.4L560 168.5L555 169.4L550 177.3L545 177.0L540 172.3L535 165.8L530 163.4L525 170.0L520 172.5L515 173.0L510 169.7L505 161.5L500 162.5L495 170.0L490 177.1L485 180.6L480 178.0L475 167.4L470 168.8L465 171.0L460 172.6L455 169.8L450 167.4L445 159.6L440 165.0L435 169.2L430 173.2L425 174.4L420 176.9L415 170.9L410 172.3L405 175.6L400 176.9L395 175.5L390 170.1L385 159.0L380 152.1L375 159.0L370 175.2L365 169.5L360 165.8L355 168.6L350 163.6L345 178.1L340 188.5L335 186.5L330 185.8L325 150.3L320 146.4L315 148.6L310 172.2L305 167.7L300 160.5L295 160.2L290 151.8L285 180.1L280 214.6L275 194.7L270 174.0L265 152.2L260 158.4L255 162.5L250 163.7L245 166.4L240 139.2L235 129.2L230 115.5L225 176.5L220 224.1L215 240.5L210 210.8L205 191.6L200 134.5L195 163.5L190 217.3L185 198.0L180 144.2L175 138.3L170 123.7L165 166.6L160 180.9L155 189.8L150 186.2L145 154.0L140 163.3L135 203.9L130 194.8L125 175.1L120 147.8L115 125.3L110 141.8L105 147.1L100 167.6L95 169.1L90 185.6L85 160.0L80 158.8L75 172.1L70 185.7L65 185.0L60 178.1L55 148.3L50 141.8L45 159.8L40 165.6L35 180.3L30 158.2L25 159.7L20 167.7L15 174.0L10 191.2L5 184.0L0 172.5"/></svg>Raw EEG</div>
+<div class="enc on1"><strong>EEG encoder</strong>under one million parameters</div>
+<div class="in2"><svg viewBox="0 0 120 70"><path d="M8 8H112V62H8Z"/><path d="M8 54L40 28L62 46L80 34L112 56"/><circle cx="88" cy="22" r="6"/></svg>Picture</div>
+<div class="enc on2"><strong>Image model</strong>already understands pictures</div>
+<div class="space2"><svg viewBox="0 0 200 170"><path d="M52 44L66 54M140 40L126 50M96 122L112 114"/><circle class="e" cx="48" cy="41" r="8"/><circle class="e" cx="144" cy="37" r="8"/><circle class="e" cx="92" cy="125" r="8"/><rect x="66" y="50" width="15" height="15"/><rect x="111" y="47" width="15" height="15"/><rect x="112" y="105" width="15" height="15"/></svg><strong>Shared space</strong>matching pairs end up close</div>
+</div>
+<p>Many methods answer the difficulty with bigger models or extra information. I went the other way and asked how much a small encoder can learn from the raw signal alone, trained from scratch.</p>
+<h2>The data and the test</h2>
+<p>I use <a href="https://doi.org/10.1016/j.neuroimage.2022.119754">THINGS-EEG2</a>, a public dataset in which ten people each saw thousands of photographs of objects. A model is trained and tested for each person separately, and the test is zero-shot: it has to pick among 200 kinds of object that were not in its training data.</p>
+<h2>What it does not do</h2>
+<p>This is not mind reading. The model does not redraw what someone saw or guess what they are thinking. It picks the best match from a known set of pictures, for a person whose recordings it was trained on.</p>
+<h2>Where it stands</h2>
+<p>The paper is in review, and my thesis covers the same work. The results, the paper and the code will be linked here once it is published.</p>
+</article></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<p>For roles, PhD positions or research collaboration, email is the quickest way to reach me.</p>
+<div class="links">
+<a href="mailto:umutalan02@hotmail.com">umutalan02@hotmail.com</a>
+<a href="https://www.linkedin.com/in/umuutasln">LinkedIn</a>
+<a href="https://github.com/umutaslan1">GitHub</a>
+
+<a href="../Umut_Aslan_CV.pdf">CV (PDF)</a>
+</div>
+<p class="small">© 2026 Umut Aslan, Istanbul</p>
+</div></footer>
+</body>
+</html>

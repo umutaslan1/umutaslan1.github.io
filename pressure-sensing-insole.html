@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pressure-sensing insole, Umut Aslan</title>
+<meta name="description" content="Graphene and carbon nanotube pressure sensors built into a shoe insole for gait analysis.">
+<link rel="canonical" href="https://umutaslan.dev/projects/pressure-sensing-insole.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pressure-sensing insole, Umut Aslan">
+<meta property="og:description" content="Graphene and carbon nanotube pressure sensors built into a shoe insole for gait analysis.">
+<meta property="og:url" content="https://umutaslan.dev/projects/pressure-sensing-insole.html">
+<meta property="og:image" content="https://umutaslan.dev/img/insoles.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="stylesheet" href="../style.css?v=12">
+</head>
+<body class="eng">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="wrap bar" aria-label="Main">
+<a class="name" href="../index.html">Umut Aslan</a>
+<a href="../engineering.html" aria-current="true">Engineering</a>
+<a href="../art.html">Art</a>
+<a href="../my-world.html">My World</a>
+<a href="../Umut_Aslan_CV.pdf">CV</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="wrap page"><h1>Pressure-sensing insole</h1><p>A team project from my internship at the Marmara MEMS/NEMS/MOEMS Lab in summer 2022: making soft pressure sensors from scratch and using them to see how weight moves through a foot.</p></div>
+</header>
+<main id="main">
+<section><div class="wrap"><article><h2>Why</h2><p>Where and when the foot carries load says a lot about how a person walks. The aim was a wearable that records this for gait analysis, with possible use in diagnosing and following some conditions.</p><h2>The sensing material</h2><p>We mixed multi-walled carbon nanotubes and graphene into PDMS, a flexible silicone. Alone, PDMS is an insulator. With enough filler, the particles form conductive paths through it, and pressing the material changes its resistance. That change is the signal.</p><p>The fillers were dispersed in isopropyl alcohol, mixed into the PDMS on a heated stirrer, then moulded and cut into discs. We also tried a PDMS foam process, but dropped it after the first experiments gave poor results.</p><div class="pair"><figure><img src="../img/moulds.jpg" alt="Black composite in moulds under yellow cleanroom light" loading="lazy"><figcaption>Composite in the moulds, under the lab’s yellow light.</figcaption></figure><figure><img src="../img/sensor-discs.jpg" alt="Eight black sensor discs of different sizes" loading="lazy"><figcaption>Finished sensor discs.</figcaption></figure></div><h2>Testing under load</h2><p>We pressed each sensor with a force gauge while reading its resistance on a multimeter, to learn how much force it could take and how its resistance responded.</p><h2>From sensor to insole</h2><p>Each disc sits between copper contacts. The layout uses six positions per foot: heel, lower and upper midfoot, two metatarsal points and the big toe. A microcontroller reads all six at once and sends the values to a computer, where a Processing sketch colours each point by pressure.</p><div class="pair"><figure><img src="../img/insole-arduino.jpg" alt="Insole wired to an Arduino board" loading="lazy"><figcaption>An insole connected to an Arduino Uno.</figcaption></figure><figure><img src="../img/foot-map.jpg" alt="Outline of two feet with coloured dots at the sensor points" loading="lazy" class="whole"><figcaption>The live view for both feet. Red marks the points under pressure.</figcaption></figure></div></article></div></section>
+</main>
+<footer id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<p>For roles, PhD positions or research collaboration, email is the quickest way to reach me.</p>
+<div class="links">
+<a href="mailto:umutalan02@hotmail.com">umutalan02@hotmail.com</a>
+<a href="https://www.linkedin.com/in/umuutasln">LinkedIn</a>
+<a href="https://github.com/umutaslan1">GitHub</a>
+
+<a href="../Umut_Aslan_CV.pdf">CV (PDF)</a>
+</div>
+<p class="small">© 2026 Umut Aslan, Istanbul</p>
+</div></footer>
+</body>
+</html>
