@@ -123,3 +123,8 @@ figure{margin:2rem 0}figure img{border:1px solid var(--line)}figcaption{margin-t
 .doors svg{width:44px;height:44px}.doors h2{font-size:clamp(1.05rem,1.7vw,1.35rem);margin:clamp(.5rem,1.6vh,1.1rem) 0 .2rem}.doors p{font-size:1rem;line-height:1.4}
 @media(max-width:760px){.doors svg{width:34px;height:34px}.doors a{padding:.8rem .9rem}.doors h2{margin-top:.5rem}.doors p{font-size:.95rem}}
 .aside{margin:2rem 0 0;color:var(--slate)}
+.halo{fill:#f5b81c;opacity:.13}.water{fill:#123a52}.glint{stroke:#f5b81c;stroke-width:2.4;stroke-linecap:round}
+.hill{fill:#1d4a47}.pines{fill:#123330;stroke:#123330;stroke-width:1.1}.pines .t2{fill:#173f3b;stroke:none}
+.h1{fill:#e8e2d0}.h2{fill:#c7d6d4}.h3{fill:#d9a48a}.roof{fill:#a8502f}.lit{fill:#f5b81c}
+.ship{fill:#0a1c2b}.deck{fill:#eef4f6}.fun{fill:#f5b81c}.wins{stroke:#123a52;stroke-width:1.6;stroke-dasharray:2 2.4}
+.island text{font-size:46px}
