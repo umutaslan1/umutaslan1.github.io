@@ -93,3 +93,26 @@ figure{margin:2rem 0}figure img{border:1px solid var(--line)}figcaption{margin-t
 .still img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .still span{position:absolute;left:0;bottom:0;padding:.6rem 1rem;background:var(--amber);color:#1b2430;font-weight:650}
 @media(max-width:760px){.films{grid-template-columns:1fr}.book figure{max-width:260px}}
+
+.world{--ink:#eaf4ef;--paper:#123f3a;--mist:#1a4f49;--slate:#b3d0c6;--copper:#f5b81c;--line:#3a6f67;--foot:#0a2a27}
+.duo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:start}.duo figure{margin:0}.duo h2{margin-bottom:1rem}
+.board{display:block;width:100%;height:auto}.lt{fill:#e4ece2}.dk{fill:#6f9a8c}.bad{fill:#d9764a}.hit{fill:var(--amber)}
+.board text{font:34px "DejaVu Sans","Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2",sans-serif;text-anchor:middle}
+.wp{fill:#fff;stroke:#12302c;stroke-width:1.6;paint-order:stroke}.bp{fill:#12302c}
+.arrow{stroke:#12302c;stroke-width:5;fill:none}.head{fill:#12302c}
+.soon{color:var(--slate)}.shares>div{padding-block:1.2rem;border-top:1px solid var(--line)}.shares p{margin:.2rem 0 0}
+.corner{background:#123f3a;color:#eaf4ef;padding-block:clamp(2.2rem,5vw,3.5rem)}.corner p{margin:.6rem 0 0;font-size:1.15rem}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px}
+#hub{padding-top:clamp(1.5rem,3vw,2.5rem)}
+.doors a{text-decoration:none;padding:clamp(1.2rem,3vw,2.2rem);background:var(--mist);outline:1px solid var(--line)}
+.doors a:hover{background:var(--amber);color:#12302c}.doors a:focus-visible{outline:3px solid var(--amber);z-index:1}
+.doors svg{width:64px;height:64px;fill:none;stroke:var(--amber);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.doors a:hover svg{stroke:#12302c}
+.doors h2{font-size:clamp(1.15rem,2.2vw,1.6rem);margin:1.6rem 0 .3rem}.doors p{margin:0}
+.room[hidden]{display:none}.in-room .page,.in-room #hub{display:none}.room{padding-top:1.5rem}.close{margin-bottom:2rem}
+.room .lead{margin-top:.8rem}
+.map{margin:1.5rem 0 2rem}.map iframe{display:block;width:100%;height:min(70vh,560px);border:0;background:var(--mist)}
+.cities details{border-top:1px solid var(--line)}.cities summary{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;cursor:pointer;font-size:1.25rem}
+.cities summary span{color:var(--slate);font-size:1rem}.cities summary::after{content:"+";order:3;font-size:1.5rem;line-height:1;color:var(--amber)}.cities [open] summary::after{content:"\2212"}.cities summary span{margin-left:auto}
+.cities ul{margin-bottom:1rem}.cities button{margin-bottom:1.3rem;padding:.6rem 1rem;font:inherit;font-weight:650;color:var(--ink);background:none;border:2px solid var(--ink);cursor:pointer}
+.player{width:100%;height:352px;border:0;margin-top:1rem}
+@media(max-width:760px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}.doors svg{width:44px;height:44px}.doors h2{margin-top:1rem}.duo{grid-template-columns:minmax(0,1fr)}.bar{column-gap:1.1rem}}
